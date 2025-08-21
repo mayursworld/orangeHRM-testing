@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="tests.AdminTests"/>
+      <class name="tests.LogoutTests"/>
+      <class name="OrangeHRM_TASK_28_07_25.OrangeHRM_TASK_28_07_25.AppTest"/>
+      <class name="base.BaseTest"/>
+      <class name="tests.LoginTests"/>
+      <class name="tests.PersonalDetailsTest"/>
+      <class name="tests.PIMTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
